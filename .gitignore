@@ -1,0 +1,25 @@
+# Eclipse files
+*.classpath
+*.project
+*.settings/
+
+# Compiled class files
+*.class
+
+# Bin and build folders
+/bin/
+/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Cache
+.cache/
